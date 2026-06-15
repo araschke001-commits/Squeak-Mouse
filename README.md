@@ -11,9 +11,9 @@ The 3d printed CAD files are Inside Parts.step and Case.step, the rest include p
 Here is the Onshape link to it: <https://cad.onshape.com/documents/4e61e2f71b3a8184c1155880/w/6a6b0ce8113edd2f889210ec/e/f6ba5dc228a9a8c2f7df7611>
 
 Here are some pictures of it:
-<img width="823" height="642" alt="Screenshot from 2026-04-20 18-55-53" src="https://github.com/user-attachments/assets/f41e10ce-092e-456b-bb00-21cdf4250320" />
+<img width="823" height="642" alt="Front Design" src="https://github.com/user-attachments/assets/f41e10ce-092e-456b-bb00-21cdf4250320" />
 
-<img width="871" height="659" alt="Screenshot from 2026-04-20 18-55-21" src="https://github.com/user-attachments/assets/209b32e4-56c7-411d-9b11-8fd099ff3e2d" />
+<img width="871" height="659" alt="Back Design" src="https://github.com/user-attachments/assets/209b32e4-56c7-411d-9b11-8fd099ff3e2d" />
 
 ## Sources
 The CAD model of the Death Star was from here: <https://www.thingiverse.com/thing:5559825>
